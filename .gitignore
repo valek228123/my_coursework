@@ -1,0 +1,10 @@
+target/
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+data/
+contracts-server.properties
+*.log
+.DS_Store
